@@ -10,7 +10,7 @@ music-player/
 ├── css/
 │   └── styles.css      # Dark theme, glassmorphism, responsive layout
 ├── js/
-│   └── script.js       # Player logic and event handling
+│   └── script.js       # Player logic and event handling.
 └── README.md
 ```
 
